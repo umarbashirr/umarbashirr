@@ -22,9 +22,11 @@ I'm an **AI-native engineer**: AI tooling isn't a side habit, it's core to how I
 - 🤖 AI-native workflow — Claude, Copilot, and AI-assisted engineering are built into how I plan, code, and review
 - 🛠️ Full-stack — comfortable end-to-end, from UI to API to data layer
 - 🌱 Currently deepening my **DevOps** skills
-- 💬 Happy to talk **React, Next.js, Angular, Express, MongoDB, and AI-assisted development**
+- 💬 Happy to talk **MERN, PERN, MEAN, PEAN, ORMs (Prisma/Mongoose/TypeORM), and AI-assisted development**
 
 ## Tech Stack
+
+Comfortable end-to-end across modern JS/TS stacks — **MERN, PERN, MEAN, PEAN** — plus the libraries and ORMs around them.
 
 <p align="left">
 <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="36" height="36"/></a>
@@ -35,13 +37,21 @@ I'm an **AI-native engineer**: AI tooling isn't a side habit, it's core to how I
 <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="36" height="36"/></a>
 <a href="https://expressjs.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="36" height="36"/></a>
 <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="36" height="36"/></a>
+<a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="36" height="36"/></a>
+<a href="https://www.prisma.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prisma/prisma-original.svg" alt="prisma" width="36" height="36"/></a>
+<a href="https://graphql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/graphql/graphql-plain.svg" alt="graphql" width="36" height="36"/></a>
+<a href="https://redis.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="redis" width="36" height="36"/></a>
 <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="36" height="36"/></a>
+<a href="https://redux.js.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="36" height="36"/></a>
+<a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="36" height="36"/></a>
 <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="36" height="36"/></a>
 <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="36" height="36"/></a>
 <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="36" height="36"/></a>
 </p>
 
-**AI tooling:** Claude Code, GitHub Copilot, ChatGPT/GPT-based agents, prompt engineering, AI-assisted debugging and code review.
+**Stacks:** MERN (MongoDB/Express/React/Node) · PERN (Postgres/Express/React/Node) · MEAN (MongoDB/Express/Angular/Node) · PEAN (Postgres/Express/Angular/Node)
+**ORMs & data layer:** Prisma, Mongoose, TypeORM, Sequelize
+**AI tooling:** Claude Code, GitHub Copilot, ChatGPT/GPT-based agents, prompt engineering, AI-assisted debugging and code review
 
 ## Connect
 
@@ -50,15 +60,4 @@ I'm an **AI-native engineer**: AI tooling isn't a side habit, it's core to how I
 <a href="https://twitter.com/umarbashirrr" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="umarbashirrr" height="28" width="36" /></a>
 <a href="https://dev.to/umarbashirr" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="umarbashirr" height="28" width="36" /></a>
 <a href="https://stackoverflow.com/users/umarbashirr" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="umarbashirr" height="28" width="36" /></a>
-</p>
-
-## GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats-eight-gules.vercel.app/api?username=umarbashirr&show_icons=true&locale=en&theme=dark" alt="umarbashirr's GitHub stats" height="165" />
-<img src="https://github-readme-stats-eight-gules.vercel.app/api/top-langs?username=umarbashirr&show_icons=true&locale=en&layout=compact&theme=dark" alt="Top languages" height="165" />
-</p>
-
-<p align="center">
-<img src="https://streak-stats.demolab.com/?user=umarbashirr&theme=dark" alt="umarbashirr's streak stats" />
 </p>
