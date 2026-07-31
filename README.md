@@ -55,10 +55,10 @@ I'm an **AI-native engineer**: AI tooling isn't a side habit, it's core to how I
 ## GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=umarbashirr&show_icons=true&locale=en&theme=default" alt="umarbashirr's GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=umarbashirr&show_icons=true&locale=en&layout=compact" alt="Top languages" height="165" />
+<img src="https://github-readme-stats-eight-gules.vercel.app/api?username=umarbashirr&show_icons=true&locale=en&theme=dark" alt="umarbashirr's GitHub stats" height="165" />
+<img src="https://github-readme-stats-eight-gules.vercel.app/api/top-langs?username=umarbashirr&show_icons=true&locale=en&layout=compact&theme=dark" alt="Top languages" height="165" />
 </p>
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=umarbashirr" alt="umarbashirr's streak stats" />
+<img src="https://streak-stats.demolab.com/?user=umarbashirr&theme=dark" alt="umarbashirr's streak stats" />
 </p>
