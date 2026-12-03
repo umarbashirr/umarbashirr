@@ -40,7 +40,6 @@ const umar = {
 |:-:|---|---|
 | 🖥️ | **[Conn](https://github.com/umarbashirr/Conn)** | A terminal, an AI agent and a browser it can drive, all side by side. Desktop **and** Android. |
 | 🎙️ | **[baatsun](https://github.com/umarbashirr/baatsun)** | Offline push-to-talk dictation for Linux. Hold a key, talk, and it types wherever your cursor is. |
-| 🗂️ | **[saas-directory](https://github.com/umarbashirr/saas-directory)** | What I'm hacking on right now 👀 |
 
 ### 🧰 My toolbox
 
