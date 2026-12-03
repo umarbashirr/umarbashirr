@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://umarbashirdev.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=2CB67D&center=true&vCenter=true&width=640&lines=Senior+Software+Engineer+%40+Xcelore+%F0%9F%9A%80;AI-native+engineer+%E2%80%94+Claude+is+my+pair+%F0%9F%A4%96;Full-stack%3A+UI+%E2%86%92+API+%E2%86%92+data+%E2%86%92+infra;Built+a+terminal+that+drives+a+browser+%F0%9F%A4%AF;Currently+leveling+up+in+DevOps+%F0%9F%8C%B1" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=2CB67D&center=true&vCenter=true&width=640&lines=Senior+Software+Engineer+%40+Xcelore+%F0%9F%9A%80;AI-native+engineer+%E2%80%94+Claude+is+my+pair+%F0%9F%A4%96;Full-stack%3A+UI+%E2%86%92+API+%E2%86%92+data+%E2%86%92+infra;Built+a+terminal+that+drives+a+browser+%F0%9F%A4%AF;Solo+builder%3A+idea+%E2%86%92+design+%E2%86%92+code+%E2%86%92+ship+%F0%9F%9B%A0%EF%B8%8F" alt="Typing intro" />
   </a>
 </p>
 
@@ -29,7 +29,7 @@ const umar = {
   pairsWith:  ["Claude Code", "Copilot", "a terminal with 14 tabs open"],
   speaks:     ["TypeScript", "JavaScript", "Python", "SQL"],
   stacks:     ["MERN", "PERN", "MEAN", "PEAN"],
-  learning:   "DevOps: containers, CI/CD, and clouds that don't rain on prod",
+  mode:       "Solo Builder: idea, design, code, deploy, repeat",
   motto:      "if it isn't shipped, it doesn't exist",
 };
 ```
